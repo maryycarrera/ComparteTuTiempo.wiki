@@ -18,4 +18,4 @@ En cuanto a las pull requests que integren cambios en la rama principal, todas d
 
 Las PRs deberían incluir una descripción detallada de los cambios que se quieren integrar, pero no es obligatorio. También debería pasar con éxito la *build* de integración; sin embargo, si esto no se cumple, se puede "arreglar" con pull requests posteriores.
 
-Todos los mensajes, nombres y descripciones deberán estar escritos en **inglés**.
+Las descripciones de las pull requests deberán estar redactadas en **inglés**. Las issues deberán estar nombradas y descritas en **castellano**. Sin embargo, el inglés también es aceptado, especialmente si no se utiliza una plantilla de issue.
