@@ -14,7 +14,7 @@ En cuanto a la creación de **issues**, se deberán emplear las plantillas dispo
 
 ***
 
-En cuanto a las pull requests que integren cambios en la rama principal, todas deberán nombrarse igual que la issue a la que hacen referencia. Si, por ejemplo, la PR no resuelve una issue completa, sino que integra parte del código necesario para completarla, el nombre de la PR puede incluir de forma breve qué parte de la issue se está resolviendo. Por ejemplo, si para completar una issue que se llama `[HU] Iniciar sesión` se ha dividido el trabajo en la creación de datos de prueba, el desarrollo del backend y el desarrollo de la interfaz de usuario, la pull request que integra los datos de prueba en la rama `main` debería llamarse `[HU] Iniciar sesión - Datos prueba`.
+En cuanto a las **pull requests** que integren cambios en la rama principal, todas deberán nombrarse igual que la issue a la que hacen referencia. Si, por ejemplo, la PR no resuelve una issue completa, sino que integra parte del código necesario para completarla, el nombre de la PR puede incluir de forma breve qué parte de la issue se está resolviendo. Por ejemplo, si para completar una issue que se llama `[HU] Iniciar sesión` se ha dividido el trabajo en la creación de datos de prueba, el desarrollo del backend y el desarrollo de la interfaz de usuario, la pull request que integra los datos de prueba en la rama `main` debería llamarse `[HU] Iniciar sesión - Datos prueba`.
 
 Las PRs deberían incluir una descripción detallada de los cambios que se quieren integrar, pero no es obligatorio. También debería pasar con éxito la *build* de integración; sin embargo, si esto no se cumple, se puede "arreglar" con pull requests posteriores.
 
