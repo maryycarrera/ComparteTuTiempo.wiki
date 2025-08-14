@@ -1,1 +1,0 @@
-¡Bienvenid@ a la Wiki de ComparteTuTiempo!
