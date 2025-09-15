@@ -7,6 +7,7 @@ Deberá seguirse la siguiente política para la creación y nombrado de ramas:
 * Por cada **Bug** reportado mediante issues, se creará sólo una rama con la siguiente nomenclatura: `bug/nombre-del-bug`.
 * Por cada **Petición de Cambio** solicitada mediante issues, se creará sólo una rama con la siguiente nomenclatura: `change/nombre-del-cambio`.
 * Por cada requisito pendiente planificado en forma de issues de tipo **Regla de Negocio, Requisito de Información, Caso de Uso o Historia de Usuario**, se creará al menos una rama con la siguiente nomenclatura: `feature/nombre-del-requisito`. Si se quiere crear más de una rama para alguna de estas issues, con el fin de garantizar la atomicidad de los commits y la integración continua, la nomenclatura deberá ser `feature/nombre-del-requisito/nombre-de-la-funcionalidad`. Tanto el nombre del requisito como de la funcionalidad deberán ser breves.
+* Por cada **Resultado del análisis de SonarCloud** registrado mediante issues, se creará sólo una rama con la siguiente nomenclatura: `sonar/nombre-de-la-issue`.
 
 ***
 
