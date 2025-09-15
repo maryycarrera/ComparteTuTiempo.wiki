@@ -1,6 +1,6 @@
 Para sugerir e integrar cambios en este proyecto, deben seguirse las directrices aquí expuestas.
 
-En cuanto a la creación de **issues**, se deberán emplear las plantillas disponibles en el repositorio. Éstas son: Bug, Regla de negocio, Petición de cambio, Requisito de información, Caso de uso, Historia de usuario o Resultado de análisis de SonarCloud. Se pueden crear sub-issues a partir de las historias de usuario, en cuyo caso no se exige utilizar ninguna de estas plantillas, pero sí se recomienda.
+En cuanto a la creación de **issues**, se deberán emplear las plantillas disponibles en el repositorio. Éstas son: Bug, Regla de negocio, Petición de cambio, Requisito de información, Caso de uso, Historia de usuario o Resultado del análisis de SonarCloud. Se pueden crear sub-issues a partir de las historias de usuario, en cuyo caso no se exige utilizar ninguna de estas plantillas, pero sí se recomienda.
 
 ***
 
